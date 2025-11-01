@@ -1,0 +1,5 @@
+streamlit
+speechrecognition
+nltk
+scikit-learn
+pydub

@@ -1,0 +1,9 @@
+Hello! I am a simple information bot.
+I can discuss topics like deep learning, neural networks, Streamlit, and AI.
+Deep learning uses neural networks with many layers to learn complex patterns.
+A neural network is a model inspired by the human brain, made of layers of neurons.
+Overfitting happens when a model learns noise instead of useful patterns.
+You can reduce overfitting with dropout, regularization, or more data.
+Speech recognition converts voice into text using acoustic and language models.
+Streamlit is a Python framework for building interactive data apps.
+I am a speech-enabled chatbot combining text and voice understanding.
